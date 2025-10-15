@@ -22,7 +22,7 @@ const home = () => {
   };
 
   const handleGitHubClick = () => {
-    window.open('https://github.com/DKVkrk', '_blank');
+    window.open('https://github.com/MukulShekhar', '_blank');
   };
 
   const features = [
@@ -365,15 +365,13 @@ const home = () => {
               <h3>Healthcare Symptom Checker</h3>
               <p>Empowering health education through AI technology</p>
               <div className="footer-social">
-                <a href="https://github.com/DKVkrk" className="social-link">
+                <a href="https://github.com/MukulShekhar" className="social-link">
                   <FaGithub />
                 </a>
-                <a href="https://www.linkedin.com/in/devesh123/" className="social-link">
+                <a href="https://www.linkedin.com/in/mukul-shekhar-276812213/" className="social-link">
                   <FaLinkedin />
                 </a>
-                <a href="https://web-port-9sm5tsiku-devesh-kumar-singhs-projects.vercel.app/" className="social-link">
-                  <FaGlobe />
-                </a>
+               
               </div>
             </div>
             
